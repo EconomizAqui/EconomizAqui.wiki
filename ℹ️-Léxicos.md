@@ -19,7 +19,7 @@ Data|Responsáveis| Versão
 | **Noção:** | Aquele que, por direito de uso, serve-se de algo ou desfruta de suas utilidades. |
 | **Classificação:** | Objeto |
 | **Impacto(s):** | Pessoas assumem a posição de usuários ao utilizarem algo ou alguma coisa
-| **Sinônimo(s):** | Utilizador, utente, cliente, usador, usufruidor, desfrutador, usufrutuário, usufrutueiro. |
+| **Sinônimo(s):** | Utilizador, utente, [cliente](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#cliente), usador, usufruidor, desfrutador, usufrutuário, usufrutueiro. |
 
 
 ## Lista de compras
@@ -78,7 +78,7 @@ Data|Responsáveis| Versão
 | :--: | :-- |
 | **Noção:** | Objeto produzido para ser vendido em [mercado](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#mercado). |
 | **Classificação:** | Objeto |
-| **Impacto(s):** | O cliente [compra](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#compra) um [produto](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#produto) no [mercado](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#mercado).  |
+| **Impacto(s):** | O [cliente](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#cliente) [compra](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#compra) um [produto](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#produto) no [mercado](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#mercado).  |
 | **Sinônimo(s):** | Mercadoria, [Compra](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#compra) |
 
 
@@ -95,7 +95,7 @@ Data|Responsáveis| Versão
 | :--: | :-- |
 | **Noção:** | [Produto](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#produto)  adquirido  em um [mercado](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#mercado) mediante  pagamento. |
 | **Classificação:** | Verbo |
-| **Impacto(s):** | O cliente faz compras.   |
+| **Impacto(s):** | O [cliente](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#cliente) faz compras.   |
 | **Sinônimo(s):** | [Produto](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#produto), Mercadoria |
 
 ## Cadastrar
@@ -103,15 +103,15 @@ Data|Responsáveis| Versão
 | :--: | :-- |
 | **Noção:** | Inserir informações a respeito de algo. |
 | **Classificação:** | Verbo |
-| **Impacto(s):** | O cliente cadastra preços para os [produtos](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#produto). |
+| **Impacto(s):** | O [cliente](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#cliente) cadastra [preços](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#preço) para os [produtos](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#produto). |
 | **Sinônimo(s):** | Registrar |
 
 ## Alterar
 | Nome: | Alterar |
 | :--: | :-- |
-| **Noção:** | Modificar informações cadastradas a respeito de algo. |
+| **Noção:** | Modificar informações [cadastradas](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#cadastrar) a respeito de algo. |
 | **Classificação:** | Verbo |
-| **Impacto(s):** | O cliente altera um preço cadastrado para um [produto](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#produto). |
+| **Impacto(s):** | O [cliente](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#cliente) altera um [preço](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#preço) [cadastrado](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#cadastrar) para um [produto](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#produto). |
 | **Sinônimo(s):** | Modificar, Mudar |
 
 ## Cliente
@@ -127,6 +127,6 @@ Data|Responsáveis| Versão
 | :--: | :-- |
 | **Noção:** | Ação de buscar mais informações a respeito de algo. |
 | **Classificação:** | Verbo |
-| **Impacto(s):** | O cliente pesquisa preços de [produtos](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#produto). |
+| **Impacto(s):** | O [cliente](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#cliente) pesquisa [preços](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#preço) de [produtos](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#produto). |
 | **Sinônimo(s):** | Buscar, Procurar |
 
