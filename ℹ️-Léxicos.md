@@ -8,7 +8,7 @@ Data|Responsáveis| Versão
 | :--: | :-- |
 | **Noção:** | Lugar público onde negociantes expõem e vendem gêneros alimentícios e artigos de uso rotineiro. |
 | **Classificação:** | Objeto |
-| **Impacto(s):** | Pessoas utilizam o mercado para adquirir produtos e/ou serviços
+| **Impacto(s):** | Pessoas utilizam o [mercado](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#mercado) para adquirir produtos e/ou serviços
 | **Sinônimo(s):** | comércio, mercadejo, mercancia, negócio, tráfico. |
 
 
@@ -76,9 +76,9 @@ Data|Responsáveis| Versão
 ## Produto
 | Nome: | Produto |
 | :--: | :-- |
-| **Noção:** | Objeto produzido para ser vendido em mercado. |
+| **Noção:** | Objeto produzido para ser vendido em [mercado](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#mercado). |
 | **Classificação:** | Objeto |
-| **Impacto(s):** | O cliente compra um produto no mercado.  |
+| **Impacto(s):** | O cliente compra um produto no [mercado](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#mercado).  |
 | **Sinônimo(s):** | Mercadoria, Compra |
 
 
@@ -87,13 +87,13 @@ Data|Responsáveis| Versão
 | :--: | :-- |
 | **Noção:** | Quantidade monetária atribuida à um produto. |
 | **Classificação:** | Objeto |
-| **Impacto(s):** | Os produtos do mercado têm preços.   |
+| **Impacto(s):** | Os produtos do [mercado](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#mercado) têm preços.   |
 | **Sinônimo(s):** | Valor, custo |
 
 ## Compra
 | Nome: | Compra |
 | :--: | :-- |
-| **Noção:** | Produto  adquirido  em um mercado mediante  pagamento. |
+| **Noção:** | Produto  adquirido  em um [mercado](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#mercado) mediante  pagamento. |
 | **Classificação:** | Verbo |
 | **Impacto(s):** | O cliente faz compras.   |
 | **Sinônimo(s):** | Produto, Mercadoria |
