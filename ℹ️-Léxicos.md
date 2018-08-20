@@ -24,12 +24,12 @@ Data|Responsáveis| Versão
 
 ## Lista de compras
 
-| Nome: | Lista de compras |
+| Nome: | Lista de [compras](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#compra) |
 | :--: | :-- |
 | **Noção:** |Lista que contém produtos e/ou itens |
 | **Classificação:** | Objeto |
 | **Impacto(s):** | Pessoas elaboram e utilizam listas com itens  que desejam comprar
-| **Sinônimo(s):** | Carrinho de compras, lista de desejo  |
+| **Sinônimo(s):** | Carrinho de [compras](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#compra), lista de desejo  |
 
 
 ## Favoritos
@@ -78,8 +78,8 @@ Data|Responsáveis| Versão
 | :--: | :-- |
 | **Noção:** | Objeto produzido para ser vendido em [mercado](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#mercado). |
 | **Classificação:** | Objeto |
-| **Impacto(s):** | O cliente compra um produto no [mercado](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#mercado).  |
-| **Sinônimo(s):** | Mercadoria, Compra |
+| **Impacto(s):** | O cliente [compra](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#compra) um produto no [mercado](https://github.com/DSW-2018/projetoDesenho/wiki/%E2%84%B9%EF%B8%8F-L%C3%A9xicos#mercado).  |
+| **Sinônimo(s):** | Mercadoria, [Compra](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#compra) |
 
 
 ## Preço
@@ -117,9 +117,9 @@ Data|Responsáveis| Versão
 ## Cliente
 | Nome: | Cliente |
 | :--: | :-- |
-| **Noção:** | Indivíduo que compra algo. |
+| **Noção:** | Indivíduo que [compra](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#compra) algo. |
 | **Classificação:** | Objeto |
-| **Impacto(s):** | O cliente compra produtos. |
+| **Impacto(s):** | O cliente [compra](https://github.com/DSW-2018/projetoDesenho/wiki/ℹ️-Léxicos#compra) produtos. |
 | **Sinônimo(s):** | Comprador |
 
 ## Pesquisar
