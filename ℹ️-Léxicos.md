@@ -71,3 +71,62 @@ Data|Responsáveis| Versão
 | **Classificação:** | Estado |
 | **Impacto(s):** | Pessoas realizam logout 
 | **Sinônimo(s):** | Sair, Desconectar, desautenticar|
+
+
+## Produto
+| Nome: | Produto |
+| :--: | :-- |
+| **Noção:** | Objeto produzido para ser vendido em mercado. |
+| **Classificação:** | Objeto |
+| **Impacto(s):** | O cliente compra um produto no mercado.  |
+| **Sinônimo(s):** | Mercadoria, Compra |
+
+
+## Preço
+| Nome: | Preço |
+| :--: | :-- |
+| **Noção:** | Quantidade monetária atribuida à um produto. |
+| **Classificação:** | Objeto |
+| **Impacto(s):** | Os produtos do mercado têm preços.   |
+| **Sinônimo(s):** | Valor, custo |
+
+## Compra
+| Nome: | Compra |
+| :--: | :-- |
+| **Noção:** | Produto  adquirido  em um mercado mediante  pagamento. |
+| **Classificação:** | Verbo |
+| **Impacto(s):** | O cliente faz compras.   |
+| **Sinônimo(s):** | Produto, Mercadoria |
+
+## Cadastrar
+| Nome: | Cadastrar |
+| :--: | :-- |
+| **Noção:** | Inserir informações a respeito de algo. |
+| **Classificação:** | Verbo |
+| **Impacto(s):** | O cliente cadastra preços para os produtos. |
+| **Sinônimo(s):** | Registrar |
+
+## Alterar
+| Nome: | Alterar |
+| :--: | :-- |
+| **Noção:** | Modificar informações cadastradas a respeito de algo. |
+| **Classificação:** | Verbo |
+| **Impacto(s):** | O cliente altera um preço cadastrado para um produto. |
+| **Sinônimo(s):** | Modificar, Mudar |
+
+## Cliente
+| Nome: | Cliente |
+| :--: | :-- |
+| **Noção:** | Indivíduo que compra algo. |
+| **Classificação:** | Objeto |
+| **Impacto(s):** | O cliente compra produtos. |
+| **Sinônimo(s):** | Comprador |
+
+## Pesquisar
+| Nome: | Pesquisar |
+| :--: | :-- |
+| **Noção:** | Ação de buscar mais informações a respeito de algo. |
+| **Classificação:** | Verbo |
+| **Impacto(s):** | O cliente pesquisa preços de produtos. |
+| **Sinônimo(s):** | Buscar, Procurar |
+
