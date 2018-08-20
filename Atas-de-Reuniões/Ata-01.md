@@ -1,0 +1,11 @@
+|||
+|--|--|
+| Data | 20/08/2018 |
+| Horário de Início | 10h |
+| Horário de Término | 10h50 |
+| Local | Mocap |
+| Participantes | Amanda Bezerra, Caio Gabriel, Eduardo Junio, João Saliba, Mateus de Oliveira, Matheus Roberto, Rafael Bragança, Vinícius Cantuária |
+| Pautas | Decidir o tema; Confeccionar artefatos inicias |
+| Decidir o tema | O grupo discutiu e decidiu fazer uma aplicação de comparação de preços para produtos de supermercados. A princípio, os cadastros dos produtos e as fiscalizações da veracidade serão feitos pela comunidade |
+| Confeccionar artefatos inicias | O grupo dividiu-se em dupla para a confecção do seguintes artefatos: 5W2H (Mateus e Matheus), Léxicos (Amanda e Eduardo), Mapa Mental (Rafael e Vinícius Cantuária), Rich Picture (Caio e João) |
+| Observação | Alguns artefatos não foram concluídos |
