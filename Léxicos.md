@@ -4,13 +4,72 @@ Data|Responsáveis| Versão
 ---|-----|---
 20/08/2018| Eduardo Júnio, Amanda Bezerra| 0.1
 
-## Nome
-| Nome: | - |
+## Mercado
+
+| Nome: | Mercado |
 | :--: | :-- |
-| **Noção:** | - |
-| **Classificação:** | - |
-| **Impacto(s):** | - |
-| **Sinônimo(s):** | - |
+| **Noção:** | Lugar público onde negociantes expõem e vendem gêneros alimentícios e artigos de uso rotineiro. |
+| **Classificação:** | Objeto |
+| **Impacto(s):** | Pessoas utilizam o mercado para adquirir produtos e/ou serviços
+| **Sinônimo(s):** | comércio, mercadejo, mercancia, negócio, tráfico. |
+
+
+## Usuário
+
+| Nome: | Usuário |
+| :--: | :-- |
+| **Noção:** | Aquele que, por direito de uso, serve-se de algo ou desfruta de suas utilidades. |
+| **Classificação:** | Objeto |
+| **Impacto(s):** | Pessoas assumem a posição de usuários ao utilizarem algo ou alguma coisa
+| **Sinônimo(s):** | Utilizador, utente, cliente, usador, usufruidor, desfrutador, usufrutuário, usufrutueiro. |
+
+
+## Lista de compras
+
+| Nome: | Lista de compras |
+| :--: | :-- |
+| **Noção:** |Lista que contém produtos e/ou itens |
+| **Classificação:** | Objeto |
+| **Impacto(s):** | Pessoas elaboram e utilizam listas com itens  que desejam comprar
+| **Sinônimo(s):** | Carrinho de compras, lista de desejo  |
+
+
+## Favoritos
+
+| Nome: | Favoritos |
+| :--: | :-- |
+| **Noção:** |O que agrada mais |
+| **Classificação:** | Objeto |
+| **Impacto(s):** | Pessoas e/ou produtos podem ser favoritos à indivíduos
+| **Sinônimo(s):** | Predileto, preferido |
 
 
 
+## Excluir 
+
+| Nome: | Excluir |
+| :--: | :-- |
+| **Noção:** |Deixar de ter ou fazer parte de algo ou alguma coisa|
+| **Classificação:** | Verbo |
+| **Impacto(s):** | Pessoas excluem dados e informações
+| **Sinônimo(s):** | Expulsar, retirar, omitir, rejeitar|
+
+
+## Logar 
+
+| Nome: | Logar |
+| :--: | :-- |
+| **Noção:** | Identificação do utilizador de um sistema |
+| **Classificação:** | Estado |
+| **Impacto(s):** | Pessoas realizam login para ter acesso à determinadas informações
+| **Sinônimo(s):** | Login, entrar, autenticar|
+
+
+## Logout 
+
+| Nome: | Logout |
+| :--: | :-- |
+| **Noção:** | Desconexão de um sistema de informática |
+| **Classificação:** | Estado |
+| **Impacto(s):** | Pessoas realizam logout 
+| **Sinônimo(s):** | Sair, Desconectar, desautenticar|
