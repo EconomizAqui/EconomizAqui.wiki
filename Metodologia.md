@@ -16,7 +16,7 @@
 
 ## Metodologia
 
-<p align="justify"> A equipe decidiu utilizar o SCRUM, com a adequação de práticas ágeis a fim de favorecer o gerenciamento da equipe e proporcionar um ambiente de desenvolvimento integrado.
+<p align="justify"> A equipe decidiu utilizar o SCRUM, com a adequação de práticas ágeis a fim de favorecer o gerenciamento da equipe e proporcionar um ambiente de desenvolvimento integrado. Os papéis presentes na equipe serão: Scrum Master e desenvolvedores. As sprints terão duração de uma semana (7 dias). Todas as reuniões serão devidamente documentadas em atas diretamente na plataforma github/wiki. 
 
 
 
