@@ -1,0 +1,10 @@
+## O que é?
+
+"O mapa mental é a organização das suas tarefas e ideias de uma forma mais simples".
+
+## Objetivo
+
+"Os mapas mentais têm como objetivo não só organizar mas também solucionar problemas que, à partida, parecem muito complexos, mas que com a divisão de passos acabam ficando bem mais simples".
+
+## Versao 1.0
+https://imgur.com/a/ehwhrGw
