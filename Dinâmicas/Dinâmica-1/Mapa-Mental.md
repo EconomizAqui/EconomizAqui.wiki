@@ -1,3 +1,7 @@
+Data|Responsáveis| Versão
+--|--|--
+20/08/2018 | Rafael Bragança e Vinícius Cantuária | 0.1
+
 ## O que é?
 
 "O mapa mental é a organização das suas tarefas e ideias de uma forma mais simples".
