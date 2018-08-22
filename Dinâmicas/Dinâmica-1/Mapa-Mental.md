@@ -11,7 +11,7 @@ Data|Responsáveis| Versão
 "Os mapas mentais têm como objetivo não só organizar mas também solucionar problemas que, à partida, parecem muito complexos, mas que com a divisão de passos acabam ficando bem mais simples".
 [2]
 ## Versao 1.0
-![Imgur](https://i.imgur.com/MGr6Qn3.jpg)
+![Mapa-Mental](https://i.imgur.com/AJSdbKF.jpg)
 
 ## Referências
 
