@@ -13,7 +13,7 @@
 | Mateus de Oliveira | 14/0154817 | [MateusO97](https://github.com/MateusO97) |
 | Matheus Roberto | 13/0126721 | [Matheus456](https://github.com/Matheus456) |
 | Rafael Bragança | 10/0120181 | [rafaelbrg](https://github.com/rafaelbrg) |
-| Vinícius Bandeira |  | [viniciusbandeira](https://github.com/viniciusbandeira) |
+| Vinícius Bandeira | 11/0155491 | [viniciusbandeira](https://github.com/viniciusbandeira) |
 | Vinícius Cantuária | 14/0165169 | [cantuariavc](https://github.com/cantuariavc) |
 
 ## Metodologia
