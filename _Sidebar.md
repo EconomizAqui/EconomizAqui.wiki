@@ -8,7 +8,7 @@
         - 5W2H
         - [Léxicos](Léxicos)
         - [Mapa Mental](Mapa-Mental)
-        - Rich Picture(Rich-Picture)
+        - [Rich Picture](Rich-Picture)
     - Dinâmica 2
 
 - Sprints
