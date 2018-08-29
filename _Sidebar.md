@@ -2,6 +2,9 @@
 
 - Atas de Reuniões
     - [Ata 01](Ata-01)
+    - [Ata 02](Ata-02)
+    - [Ata 03](Ata-03)
+    - [Ata 04](Ata-04)
 
 - Dinâmicas
     - Dinâmica 1
