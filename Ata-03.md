@@ -1,0 +1,10 @@
+|-|-
+|--|--
+| **Data** | 27/08/2018 |
+| **Horário de Início** | 08h |
+| **Horário de Término** | 10h |
+| **Local** | Mocap |
+| **Participantes** | Amanda Bezerra, Caio Gabriel, Eduardo Junio, João Saliba, Mateus de Oliveira, Matheus Roberto, Rafael Bragança, Vinícius Cantuária, Vinícius Bandeira |
+| **Pautas** | Desenhar metodologia que será utilizada pelo grupo no projeto. |
+| **Desenhar metodologia** | O grupo discutiu entre si e recebeu orientações da professora a respeito das características das metodologias apresentadas em sala de aula afim de desenhar a sua própria, de acordo com as necessidades e objetivos de projeto que foram levantados pelo grupo. |
+| **Observação** | O desenho não foi concluído e deve ser concluído em reuniões futuras.|
