@@ -6,4 +6,4 @@
 | **Local** | Mocap |
 | **Participantes** | Amanda Bezerra, Eduardo Junio, João Saliba, Mateus de Oliveira, Matheus Roberto, Vinícius Bandeira e Vinícius Cantuária |
 | **Pautas** | Fazer brainstorming |
-| **Fazer brainstorming **| O grupo fez um brainstorming para esclarecer como a aplicação funcionará. |
+| **Fazer brainstorming**| O grupo fez um brainstorming para esclarecer como a aplicação funcionará. |

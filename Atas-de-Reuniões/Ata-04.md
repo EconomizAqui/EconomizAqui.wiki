@@ -4,7 +4,7 @@
 | **Horário de Início** | 22h |
 | **Horário de Término** | 00h |
 | **Local** | Hangouts |
-| **Participantes** | Amanda Bezerra, Caio Gabriel, Eduardo Junio, João Saliba, Mateus de Oliveira, Matheus Roberto, Rafael Bragança, Vinícius Cantuária, Vinícius Bandeira |
+| **Participantes** | Amanda Bezerra, Caio Gabriel, Eduardo Junio, João Saliba, Mateus de Oliveira, Matheus Roberto, Rafael Bragança, Vinícius Bandeira e Vinícius Cantuária |
 | **Pautas** | Continuar desenho da metodologia |
 | **Continuar desenho de processo** | O grupo deu continuidade ao desenho do metodologia, iniciado na Dinâmica 2 em sala de aula. |
 | **Observação** | O desenho não foi concluído e deve ser concluído em reuniões futuras.|
