@@ -8,7 +8,7 @@
   - [Ata 05](Ata-05)
 
 - Artefatos de Desenvolvimento
-  - [Documento de Visão](Documento-de-Visão)
+  - [Documento de Visão](Documento-de-Visão)
 
 - Dinâmicas
   - Dinâmica 1
