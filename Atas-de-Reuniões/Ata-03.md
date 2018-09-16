@@ -1,8 +1,8 @@
 |-|-
 |--|--
 | **Data** | 27/08/2018 |
-| **Horário de Início** | 08h |
-| **Horário de Término** | 10h |
+| **Horário de Início** | 8h |
+| **Horário de Término** | 9h50 |
 | **Local** | Mocap |
 | **Participantes** | Amanda Bezerra, Caio Gabriel, Eduardo Junio, João Saliba, Mateus de Oliveira, Matheus Roberto, Rafael Bragança, Vinícius Cantuária, Vinícius Bandeira |
 | **Pautas** | Desenhar metodologia que será utilizada pelo grupo no projeto. |
