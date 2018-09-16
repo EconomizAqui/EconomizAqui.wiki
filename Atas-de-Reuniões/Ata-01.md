@@ -1,8 +1,8 @@
 |-|-
 |--|--
 | Data | 20/08/2018 |
-| Horário de Início | 10h |
-| Horário de Término | 11h50 |
+| Horário de Início | 8h |
+| Horário de Término | 9h50 |
 | Local | Mocap |
 | Participantes | Amanda Bezerra, Caio Gabriel, Eduardo Junio, João Saliba, Mateus de Oliveira, Matheus Roberto, Rafael Bragança, Vinícius Cantuária |
 | Pautas | Decidir o tema; Confeccionar artefatos inicias |
