@@ -10,6 +10,10 @@ Data | Versão | Descrição | Responsáveis
     - 1.3 Definições, acrônimos e abreviações
     - 1.4 [Referências](#14)
     - 1.5 Visão geral
+  - 2 [Posicionando](#2)
+    - 2.1 [Oportunidade de Negócios](#21)
+    - 2.2 [Instrução do Problema](#22)
+    - 2.3 [Instrução de Posição do Produto](#23)
   - 3 Descrições da Parte Interessada e do Usuário
     - 3.1 Demográficos de Mercado
     - 3.2 Resumo da Parte Interessada
@@ -19,10 +23,6 @@ Data | Versão | Descrição | Responsáveis
     - 3.6 Perfis do Usuário
     - 3.7 Principais Necessidades da Parte Interessada ou do Usuário
     - 3.8 Alternativas e Concorrência
-  - 2 [Posicionando](#2)
-    - 2.1 [Oportunidade de Negócios](#21)
-    - 2.2 [Instrução do Problema](#22)
-    - 2.3 [Instrução de Posição do Produto](#23)
   - 4 Visão Geral do Produto
     - 4.1 Perspectiva do Produto
     - 4.2 Resumo das Capacidades
