@@ -13,38 +13,40 @@ Data | Versão | Descrição | Responsáveis
     - 1.1 Propósito
     - 1.2 Escopo
     - 1.3 Definições, acrônimos e abreviações
-    - 1.4 [Referências](#14-referências-)
+    - 1.4 [Referências](#14-referências)
     - 1.5 Visão geral
-  - 2 [Posicionando](#2-posicionando-)
-    - 2.1 [Oportunidade de Negócios](#21-oportunidade-de-negócios-)
-    - 2.2 [Instrução do Problema](#22-instrução-do-problema-)
-    - 2.3 [Instrução de Posição do Produto](#23-instrução-de-posição-do-produto-)
-  - 3 Descrições da Parte Interessada e do Usuário
+  - 2 [Posicionando](#2-posicionando)
+    - 2.1 [Oportunidade de Negócios](#21-oportunidade-de-negócios)
+    - 2.2 [Instrução do Problema](#22-instrução-do-problema)
+    - 2.3 [Instrução de Posição do Produto](#23-instrução-de-posição-do-produto)
+  - 3 [Descrições da Parte Interessada e do Usuário](#3-descrições-da-parte-interessada-e-do-usuário)
     - 3.1 Demográficos de Mercado
     - 3.2 Resumo da Parte Interessada
     - 3.3 Resumo do Usuário
     - 3.4 Ambiente do Usuário
     - 3.5 Perfis das Partes Interessadas
     - 3.6 Perfis do Usuário
-    - 3.7 Principais Necessidades da Parte Interessada ou do Usuário
+    - 3.7 [Principais Necessidades da Parte Interessada ou do Usuário](#37-principais-necessidades-da-parte-interessada-ou-do-usuário)
+      - 3.7.1 [Divulgação](#371-divulgação)
+      - 3.7.2 [Deslocamento](#372-deslocamento)
+      - 3.7.3 [Recordação](#373-recordação)
     - 3.8 Alternativas e Concorrência
   - 4 Visão Geral do Produto
     - 4.1 Perspectiva do Produto
     - 4.2 Resumo das Capacidades
   - 5 Recursos do Produto
-  - 6 [Restrições](#6-restricoes-)
-  - 7 [Faixas de Qualidade](#7-faixas-de-qualidade-)
-    - 7.1 [Usabilidade](#71-usabilidade-)
-    - 7.2 [Confiabilidade](#72-confiabilidade-)
-    - 7.3 [Desempenho](#73-desempenho-)
-    - 7.4 [Suportabilidade](#74-suportabilidade-)
-    - 7.5 [Restrições de Design](#75-restrições-de-design-)
+  - 6 [Restrições](#6-restrições)
+  - 7 [Faixas de Qualidade](#7-faixas-de-qualidade)
+    - 7.1 [Usabilidade](#71-usabilidade)
+    - 7.2 [Confiabilidade](#72-confiabilidade)
+    - 7.3 [Desempenho](#73-desempenho)
+    - 7.4 [Suportabilidade](#74-suportabilidade)
+    - 7.5 [Restrições de Design](#75-restrições-de-design)
 
 ## 1 Introdução
+
 ### 1.1 Propósito
-O objetivo deste documento é apresentar a aplicação [Nome] e determinar a sua utilidade e funcionalidade. Com esse propósito, será realizada uma exposição detalhada do projeto, de modo a abranger as inovações ofertadas pela aplicação, através de tópicos relativos à descrição do problema, oportunidade de negócios, descrição 
-dos envolvidos, restrições do projeto e outros.
-Dessa forma, espera-se que o leitor seja capaz de entender a proposta e as suas aplicabilidades.
+O objetivo deste documento é apresentar a aplicação [Nome] e determinar a sua utilidade e funcionalidade. Com esse propósito, será realizada uma exposição detalhada do projeto, de modo a abranger as inovações ofertadas pela aplicação, através de tópicos relativos à descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto e outros. Dessa forma, espera-se que o leitor seja capaz de entender a proposta e as suas aplicabilidades.
 
 ### 1.2 Escopo
 Tendo em vista a dificuldade de se comparar os preços dos produtos em diferentes comércios, que não disponibilizam informações por meio da internet, surge a necessidade de uma aplicação para centralizar as informações sobre os produtos desejados, apresentando ao consumidor os estabelecimentos que tem os menores preços.
@@ -54,7 +56,7 @@ Tendo em vista a dificuldade de se comparar os preços dos produtos em diferente
   - Falko. Documento de Visão. Disponível em: <https://github.com/fga-eps-mds/Falko-2017.2-BackEnd/wiki/Documento-de-Visão>. Acesso em 18 de setembro de 2018.
   - Matrícula Web. Documentação Suplementar. Disponível em:  <https://github.com/requisitos-de-software-2018-1-grupo-1/matricula-web/wiki/Documentação-Suplementar>. Acesso em 20 de setembro de 2018.
 
-### 1.5 Visão Geral 
+### 1.5 Visão Geral
 A organização do documento dá-se de maneira a possibilitar ao leitor uma melhor visualização das informações expostas. Com essa finalidade, apresenta-se inicialmente a motivação por trás da implementação, que culminou no desenvolvimento dessa proposta. Em segunda instância, são expostos os envolvidos no projeto, explicitando a equipe responsável pela gestão e desenvolvimento do software e evidenciando o valor que este irá agregar aos usuários. Logo, o arquivo retrata todas as funcionalidades do sistema e demais requisitos fundamentais para a documentação do mesmo.
 
 ## 2 Posicionando
@@ -81,33 +83,24 @@ Periodicamente, são feitas compras de produtos de limpeza e comidas para lares 
 | De outro modo | Mercado Livre,|
 | nosso produto | comparará preços de ítens doméstico que são comprados periodicamente.|
 
-## 3 Descrição da parte interessada e do Usuário
+## 3 Descrições da Parte Interessada e do Usuário
 
 ### 3.7 Principais Necessidades da Parte Interessada ou do Usuário
+
 #### 3.7.1 Divulgação
-A forma de divulgação mais comum utilizada por comércios é o panfleto, porém alg
-umas vezes eles se encontram desatualizados e para alterar isto deve se criar um
- novo, sem contar que alguns lugares não divulgam os preços.
+A forma de divulgação mais comum utilizada por comércios é o panfleto, porém algumas vezes eles se encontram desatualizados e para alterar isto deve se criar um novo, sem contar que alguns lugares não divulgam os preços.
 
 #### 3.7.2 Deslocamento
-Para a comparação de preços é necessário ir de comércio em comércio procurando o
- melhor preço para comprar o produto desejado, isso demanda tempo e custo de loc
-omoção.
+Para a comparação de preços é necessário ir de comércio em comércio procurando o melhor preço para comprar o produto desejado, isso demanda tempo e custo de locomoção.
 
 #### 3.7.3 Recordação
-Para fazer a comparação de preços as pessoas costumam confiar em suas lembranças
- e os mais cuidados anotar em papéis, porém quando se trata de vários produtos é
- difícil lembrar o preço de cada um, tanto para fazer uma comparação entre comér
-cios quanto para comparar com o mês anterior.
-
+Para fazer a comparação de preços as pessoas costumam confiar em suas lembranças e os mais cuidados anotar em papéis, porém quando se trata de vários produtos é difícil lembrar o preço de cada um, tanto para fazer uma comparação entre comércios quanto para comparar com o mês anterior.
 
 ## 4 Visão Geral do Produto
+
 ### 4.1 Perspectiva do produto
 
-O sistema terá a função de auxiliar os consumidores, identificando os melhores p
-reços entre os comércios. O mesmo fornecerá comparações sobre produtos iguais de
- diferentes comércios, indicando ao consumidor qual é o comércio mais econômico 
-para ele realizar as compras.
+O sistema terá a função de auxiliar os consumidores, identificando os melhores preços entre os comércios. O mesmo fornecerá comparações sobre produtos iguais de diferentes comércios, indicando ao consumidor qual é o comércio mais econômico para ele realizar as compras.
 
 ### 4.2 Resumo dos recursos
 
@@ -118,14 +111,12 @@ para ele realizar as compras.
 | Visualização do histórico do preço de um produto | Gráfico indicando o comportamento do preço do produto no decorrer de um intervalo |
 | Avaliação do usuário sobre o preço do produto | Espaço reservado para que o usuário possa avaliar a veracidade dos preços |
 
-
-
 ## 6 Restrições
 
 Para a utilização do produto descrito, o usuário deverá ter acesso aos dados do sistema que são disponibilizados por outros usuários, implicando assim em certas limitações, tais como:
 
-* O usuário deve dispor de acesso a internet;
-* O usuário deve dispor de um navegador;
+- O usuário deve dispor de acesso a internet
+- O usuário deve dispor de um navegador
 
 ## 7 Faixas de Qualidade
 
