@@ -31,7 +31,7 @@ Data | Versão | Descrição | Responsáveis
     - 4.1 Perspectiva do Produto
     - 4.2 Resumo das Capacidades
   - 5 Recursos do Produto
-  - 6 Restrições
+  - 6 [Restrições](#6-restricoes-)
   - 7 [Faixas de Qualidade](#7-faixas-de-qualidade-)
     - 7.1 [Usabilidade](#71-usabilidade-)
     - 7.2 [Confiabilidade](#72-confiabilidade-)
@@ -69,6 +69,26 @@ Periodicamente, são feitas compras de produtos de limpeza e comidas para lares 
 | que | gera um lista com os menores preços de ítens domésticos dos mercados mais próximos. |
 | De outro modo | Mercado Livre,|
 | nosso produto | comparará preços de ítens doméstico que são comprados periodicamente.|
+
+### 3. Descrição da parte interessada e do Usuário
+#### 3.7. Principais Necessidades da Parte Interessada ou do Usuário
+
+#### 3.7.1. Divulgação
+A forma de divulgação mais comum utilizada por comércios é o panfleto, porém alg
+umas vezes eles se encontram desatualizados e para alterar isto deve se criar um
+ novo, sem contar que alguns lugares não divulgam os preços.
+
+#### 3.7.2. Deslocamento
+Para a comparação de preços é necessário ir de comércio em comércio procurando o
+ melhor preço para comprar o produto desejado, isso demanda tempo e custo de loc
+omoção.
+
+#### 3.7.3. Recordação
+Para fazer a comparação de preços as pessoas costumam confiar em suas lembranças
+ e os mais cuidados anotar em papéis, porém quando se trata de vários produtos é
+ difícil lembrar o preço de cada um, tanto para fazer uma comparação entre comér
+cios quanto para comparar com o mês anterior.
+
 
 ### 4. Visão Geral do Produto
 #### 4.1. Perspectiva do produto
