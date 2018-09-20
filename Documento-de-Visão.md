@@ -10,11 +10,11 @@ Data | Versão | Descrição | Responsáveis
 
 ## Índice Analítico
   - 1 [Introdução](#1-introdução)
-    - 1.1 Propósito
-    - 1.2 Escopo
+    - 1.1 [Propósito](#11-propósito)
+    - 1.2 [Escopo](#12-escopo)
     - 1.3 Definições, acrônimos e abreviações
     - 1.4 [Referências](#14-referências)
-    - 1.5 Visão geral
+    - 1.5 [Visão geral](#15-visão-geral)
   - 2 [Posicionando](#2-posicionando)
     - 2.1 [Oportunidade de Negócios](#21-oportunidade-de-negócios)
     - 2.2 [Instrução do Problema](#22-instrução-do-problema)
@@ -31,9 +31,9 @@ Data | Versão | Descrição | Responsáveis
       - 3.7.2 [Deslocamento](#372-deslocamento)
       - 3.7.3 [Recordação](#373-recordação)
     - 3.8 Alternativas e Concorrência
-  - 4 Visão Geral do Produto
-    - 4.1 Perspectiva do Produto
-    - 4.2 Resumo das Capacidades
+  - 4 [Visão Geral do Produto](#4-visão-geral-do-produto)
+    - 4.1 [Perspectiva do Produto](#41-perspectiva-do-produto)
+    - 4.2 [Resumo das Capacidades](#42-resumo-dos-recursos)
   - 5 Recursos do Produto
   - 6 [Restrições](#6-restrições)
   - 7 [Faixas de Qualidade](#7-faixas-de-qualidade)
@@ -95,6 +95,8 @@ Para a comparação de preços é necessário ir de comércio em comércio procu
 
 #### 3.7.3 Recordação
 Para fazer a comparação de preços as pessoas costumam confiar em suas lembranças e os mais cuidados anotar em papéis, porém quando se trata de vários produtos é difícil lembrar o preço de cada um, tanto para fazer uma comparação entre comércios quanto para comparar com o mês anterior.
+
+### 3.8 Alternativas e Concorrência
 
 ## 4 Visão Geral do Produto
 
