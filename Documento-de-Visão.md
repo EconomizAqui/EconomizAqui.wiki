@@ -6,6 +6,7 @@ Data | Versão | Descrição | Responsáveis
 20/09/2018 | 0.4 | Criação da Faixa de Qualidade, tópico 7 | Vinícius Cantuária
 20/09/2018 | 0.5 | Criação de Restrições, tópico 6 | Matheus Roberto
 20/09/2018 | 0.6 | Criação de Visão geral do produto, tópico 4 | Matheus Roberto
+20/09/2018 | 0.7 | Criação da Introdução, tópico 1 | Matheus Roberto
 
 ## Índice Analítico
   - 1 [Introdução](#1-introdução)
@@ -40,11 +41,21 @@ Data | Versão | Descrição | Responsáveis
     - 7.5 [Restrições de Design](#75-restrições-de-design-)
 
 ## 1 Introdução
+#### 1.1 Propósito
+O objetivo deste documento é apresentar a aplicação [Nome] e determinar a sua utilidade e funcionalidade. Com esse propósito, será realizada uma exposição detalhada do projeto, de modo a abranger as inovações ofertadas pela aplicação, através de tópicos relativos à descrição do problema, oportunidade de negócios, descrição 
+dos envolvidos, restrições do projeto e outros.
+Dessa forma, espera-se que o leitor seja capaz de entender a proposta e as suas aplicabilidades.
+
+#### 1.2 Escopo
+Tendo em vista a dificuldade de se comparar os preços dos produtos em diferentes comércios, que não disponibilizam informações por meio da internet, surge a necessidade de uma aplicação para centralizar as informações sobre os produtos desejados, apresentando ao consumidor os estabelecimentos que tem os menores preços.
 
 ### 1.4 Referências
   - IBM. Documento de Visão. Disponível em: <https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_4.0.6/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html>. Acesso em: 16 de setembro de 2018.
   - Falko. Documento de Visão. Disponível em: <https://github.com/fga-eps-mds/Falko-2017.2-BackEnd/wiki/Documento-de-Visão>. Acesso em 18 de setembro de 2018.
   - Matrícula Web. Documentação Suplementar. Disponível em:  <https://github.com/requisitos-de-software-2018-1-grupo-1/matricula-web/wiki/Documentação-Suplementar>. Acesso em 20 de setembro de 2018.
+
+#### 1.5 Visão Geral 
+A organização do documento dá-se de maneira a possibilitar ao leitor uma melhor visualização das informações expostas. Com essa finalidade, apresenta-se inicialmente a motivação por trás da implementação, que culminou no desenvolvimento dessa proposta. Em segunda instância, são expostos os envolvidos no projeto, explicitando a equipe responsável pela gestão e desenvolvimento do software e evidenciando o valor que este irá agregar aos usuários. Logo, o arquivo retrata todas as funcionalidades do sistema e demais requisitos fundamentais para a documentação do mesmo.
 
 ## 2 Posicionando
 
@@ -70,35 +81,35 @@ Periodicamente, são feitas compras de produtos de limpeza e comidas para lares 
 | De outro modo | Mercado Livre,|
 | nosso produto | comparará preços de ítens doméstico que são comprados periodicamente.|
 
-### 3. Descrição da parte interessada e do Usuário
-#### 3.7. Principais Necessidades da Parte Interessada ou do Usuário
+### 3 Descrição da parte interessada e do Usuário
 
-#### 3.7.1. Divulgação
+#### 3.7 Principais Necessidades da Parte Interessada ou do Usuário
+#### 3.7.1 Divulgação
 A forma de divulgação mais comum utilizada por comércios é o panfleto, porém alg
 umas vezes eles se encontram desatualizados e para alterar isto deve se criar um
  novo, sem contar que alguns lugares não divulgam os preços.
 
-#### 3.7.2. Deslocamento
+#### 3.7.2 Deslocamento
 Para a comparação de preços é necessário ir de comércio em comércio procurando o
  melhor preço para comprar o produto desejado, isso demanda tempo e custo de loc
 omoção.
 
-#### 3.7.3. Recordação
+#### 3.7.3 Recordação
 Para fazer a comparação de preços as pessoas costumam confiar em suas lembranças
  e os mais cuidados anotar em papéis, porém quando se trata de vários produtos é
  difícil lembrar o preço de cada um, tanto para fazer uma comparação entre comér
 cios quanto para comparar com o mês anterior.
 
 
-### 4. Visão Geral do Produto
-#### 4.1. Perspectiva do produto
+### 4 Visão Geral do Produto
+#### 4.1 Perspectiva do produto
 
 O sistema terá a função de auxiliar os consumidores, identificando os melhores p
 reços entre os comércios. O mesmo fornecerá comparações sobre produtos iguais de
  diferentes comércios, indicando ao consumidor qual é o comércio mais econômico 
 para ele realizar as compras.
 
-#### 4.2. Resumo dos recursos
+#### 4.2 Resumo dos recursos
 
 | **Benefício para o Cliente** | **Recursos de suporte** |
 | --- | --- |
@@ -109,7 +120,7 @@ para ele realizar as compras.
 
 
 
-### 6. Restrições
+### 6 Restrições
 
 Para a utilização do produto descrito, o usuário deverá ter acesso aos dados do sistema que são disponibilizados por outros usuários, implicando assim em certas limitações, tais como:
 
