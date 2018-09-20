@@ -4,6 +4,7 @@ Data | Versão | Descrição | Responsáveis
 18/09/2018 | 0.2 | Criação do Posicionamento, tópico 2 | Vinícius Cantuária
 20/09/2018 | 0.3 | Retirada de alguns tópicos do índice analítico | Matheus Roberto e Vinícius Cantuária
 20/09/2018 | 0.4 | Criação da Faixa de Qualidade, tópico 7 | Vinícius Cantuária
+20/09/2018 | 0.5 | Criação de Restrições, tópico 6 | Matheus Roberto
 
 ## Índice Analítico
   - 1 [Introdução](#1-introdução)
@@ -70,6 +71,13 @@ Periodicamente, são feitas compras de produtos de limpeza e comidas para lares 
 | que | gera um lista com os menores preços de ítens domésticos dos mercados mais próximos. |
 | De outro modo | Mercado Livre,|
 | nosso produto | comparará preços de ítens doméstico que são comprados periodicamente.|
+
+### 6. Restrições
+
+Para a utilização do produto descrito, o usuário deverá ter acesso aos dados do sistema que são disponibilizados por outros usuários, implicando assim em certas limitações, tais como:
+
+* O usuário deve dispor de acesso a internet;
+* O usuário deve dispor de um navegador;
 
 ## 7 Faixas de Qualidade
 
