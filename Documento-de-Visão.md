@@ -5,6 +5,7 @@ Data | Versão | Descrição | Responsáveis
 20/09/2018 | 0.3 | Retirada de alguns tópicos do índice analítico | Matheus Roberto e Vinícius Cantuária
 20/09/2018 | 0.4 | Criação da Faixa de Qualidade, tópico 7 | Vinícius Cantuária
 20/09/2018 | 0.5 | Criação de Restrições, tópico 6 | Matheus Roberto
+20/09/2018 | 0.6 | Criação de Visão geral do produto, tópico 4 | Matheus Roberto
 
 ## Índice Analítico
   - 1 [Introdução](#1-introdução)
@@ -29,9 +30,6 @@ Data | Versão | Descrição | Responsáveis
   - 4 Visão Geral do Produto
     - 4.1 Perspectiva do Produto
     - 4.2 Resumo das Capacidades
-    - 4.3 Suposições e Dependências
-    - 4.4 Custo e Precificação
-    - 4.5 Licenciamento e Instalação
   - 5 Recursos do Produto
   - 6 Restrições
   - 7 [Faixas de Qualidade](#7-faixas-de-qualidade-)
@@ -71,6 +69,25 @@ Periodicamente, são feitas compras de produtos de limpeza e comidas para lares 
 | que | gera um lista com os menores preços de ítens domésticos dos mercados mais próximos. |
 | De outro modo | Mercado Livre,|
 | nosso produto | comparará preços de ítens doméstico que são comprados periodicamente.|
+
+### 4. Visão Geral do Produto
+#### 4.1. Perspectiva do produto
+
+O sistema terá a função de auxiliar os consumidores, identificando os melhores p
+reços entre os comércios. O mesmo fornecerá comparações sobre produtos iguais de
+ diferentes comércios, indicando ao consumidor qual é o comércio mais econômico 
+para ele realizar as compras.
+
+#### 4.2. Resumo dos recursos
+
+| **Benefício para o Cliente** | **Recursos de suporte** |
+| --- | --- |
+| Visualização de preços de um único produto em diferentes comércios | Informações sobre o preço de um produto em diferentes comércios  |
+| Análise da lista de compra mais econômica | Lista de compra que compara o preço de cada produto em vários comércios e mostra em qual local saí mais barato o conjunto de compras |
+| Visualização do histórico do preço de um produto | Gráfico indicando o comportamento do preço do produto no decorrer de um intervalo |
+| Avaliação do usuário sobre o preço do produto | Espaço reservado para que o usuário possa avaliar a veracidade dos preços |
+
+
 
 ### 6. Restrições
 
