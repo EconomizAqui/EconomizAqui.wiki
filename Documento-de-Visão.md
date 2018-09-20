@@ -3,6 +3,7 @@ Data | Versão | Descrição | Responsáveis
 16/09/2018 | 0.1 | Criação do índice analítico | Vinícius Cantuária
 18/09/2018 | 0.2 | Criação do Posicionamento, tópico 2 | Vinícius Cantuária
 20/09/2018 | 0.3 | Retirada de alguns tópicos do índice analítico | Matheus Roberto e Vinícius Cantuária
+20/09/2018 | 0.4 | Criação da Faixa de Qualidade, tópico 7 | Vinícius Cantuária
 
 ## Índice Analítico
   - 1 [Introdução](#1-introdução)
@@ -11,6 +12,10 @@ Data | Versão | Descrição | Responsáveis
     - 1.3 Definições, acrônimos e abreviações
     - 1.4 [Referências](#14-referências-)
     - 1.5 Visão geral
+  - 2 [Posicionando](#2-posicionando-)
+    - 2.1 [Oportunidade de Negócios](#21-oportunidade-de-negócios-)
+    - 2.2 [Instrução do Problema](#22-instrução-do-problema-)
+    - 2.3 [Instrução de Posição do Produto](#23-instrução-de-posição-do-produto-)
   - 3 Descrições da Parte Interessada e do Usuário
     - 3.1 Demográficos de Mercado
     - 3.2 Resumo da Parte Interessada
@@ -20,10 +25,6 @@ Data | Versão | Descrição | Responsáveis
     - 3.6 Perfis do Usuário
     - 3.7 Principais Necessidades da Parte Interessada ou do Usuário
     - 3.8 Alternativas e Concorrência
-  - 2 [Posicionando](#2-posicionando-)
-    - 2.1 [Oportunidade de Negócios](#21-oportunidade-de-negócios-)
-    - 2.2 [Instrução do Problema](#22-instrução-do-problema-)
-    - 2.3 [Instrução de Posição do Produto](#23-instrução-de-posição-do-produto-)
   - 4 Visão Geral do Produto
     - 4.1 Perspectiva do Produto
     - 4.2 Resumo das Capacidades
@@ -32,13 +33,19 @@ Data | Versão | Descrição | Responsáveis
     - 4.5 Licenciamento e Instalação
   - 5 Recursos do Produto
   - 6 Restrições
-  - 7 Faixas de Qualidade
+  - 7 [Faixas de Qualidade](#7-faixas-de-qualidade-)
+    - 7.1 [Usabilidade](#71-usabilidade-)
+    - 7.2 [Confiabilidade](#72-confiabilidade-)
+    - 7.3 [Desempenho](#73-desempenho-)
+    - 7.4 [Suportabilidade](#74-suportabilidade-)
+    - 7.5 [Restrições de Design](#75-restrições-de-design-)
 
 ## 1 Introdução
 
 ### 1.4 Referências
   - IBM. Documento de Visão. Disponível em: <https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_4.0.6/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html>. Acesso em: 16 de setembro de 2018.
   - Falko. Documento de Visão. Disponível em: <https://github.com/fga-eps-mds/Falko-2017.2-BackEnd/wiki/Documento-de-Visão>. Acesso em 18 de setembro de 2018.
+  - Matrícula Web. Documentação Suplementar. Disponível em:  <https://github.com/requisitos-de-software-2018-1-grupo-1/matricula-web/wiki/Documentação-Suplementar>. Acesso em 20 de setembro de 2018.
 
 ## 2 Posicionando
 
@@ -63,3 +70,81 @@ Periodicamente, são feitas compras de produtos de limpeza e comidas para lares 
 | que | gera um lista com os menores preços de ítens domésticos dos mercados mais próximos. |
 | De outro modo | Mercado Livre,|
 | nosso produto | comparará preços de ítens doméstico que são comprados periodicamente.|
+
+## 7 Faixas de Qualidade
+
+### 7.1 Usabilidade
+- RU01 - Tempo mínimo para a execução de uma atividade
+
+  É preciso que o tempo de execução das atividades não ultrapassem o tempo de 1 minuto. Em caso deste tempo ser ultrapassado, a plataforma deve apresentar mensagem informando que o tempo de execução foi esgotado.
+
+- RU02 - Recuperação à falhas
+
+  É preciso que o sistema se recupere de possíveis falhas em pelo menos 50% dos casos.
+
+- RU03 - Baixo número de erros na execução de uma tarefa
+
+  Espera-se que o sistema apresente um número máximo de 3 erros por atividade desenvolvida pelo usuário.
+
+- RU04 - Número pequeno de passos para realização de um processo
+
+  Deve ser necessário o máximo de 10 passos para conseguir iniciar e finalizar uma tarefa no sistema.
+
+- RU05 - Facilidade de Uso
+
+  Espera-se que o sistema seja de fácil uso ao usuário, de modo que não seja preciso uso de documentação externa para execução das atividades.
+
+### 7.2 Confiabilidade
+- RC01 - Segurança
+
+  Os dados de autenticação do usuário devem ser criptografados para serem guardados no banco de dados.
+
+- RC02 - Disponibilidade
+
+  O sistema deve permanecer disponível por todo o tempo, 24/7. Para isso, o servidor deve ficar em um ambiente preparado para tal, afim de evitar possíveis contra tempos. A manutenção deve ser feita em um período fora do horário de pico, pela madrugada.
+
+- RC03 - Tempo Médio entre Falhas (MTBF)
+
+  O tempo médio entre falhas do sistema de ser de um mês.
+
+- RC04 - Tempo Médio para Reparo (MTTR)
+
+  O tempo médio de reparo de ser de um dia.
+
+- RC05 - Taxa de erros ou defeitos
+
+| Categoria | Erro |
+| -- | --
+| Pouca importância | Sistema demorar para responder.
+| Média importância | Sistema ficar fora do ar fora do período de matrícula e ajustes.
+| Muita importância | Perda total dos dados de autenticação.
+| | Vazamento dos dados de autenticação.
+| | Total incapacidade da funcionalidade de login.
+| | Sistema ficar fora do ar no período de matrícula e ajustes.
+
+### 7.3 Desempenho
+- RD01 - Otimização de acessos
+
+  Devido o grande número de acessos durante o início do mês por causa da liberação dos salários, o sistema deve utilizar um balanceamento de cargas para otimizar e garantir o acesso por todos os usuários.
+
+- RD02 - Tempo de processamento
+
+  O sistema não deve ultrapassar 30 segundos para processar a requisição de uma atividade.
+
+- RD03 - Tempo de resposta
+
+  O tempo de resposta de uma pesquisa no sistema não deve ultrapassar o prazo máximo de 1 minuto.
+
+### 7.4 Suportabilidade
+
+A aplicação poderá ser acessado por qualquer dispositivo com navegador e conectividade com a internet.
+
+### 7.5 Restrições de Design
+
+- Processo de software
+
+  Deseja-se que o sistema seja desenvolvido utilizando a metodologia ágil de modo que cada incremento seja testado devidamente antes de ser incorporado.
+
+- Design
+
+  O sistema deve possuir um design intuitivo, utilizando um formato de posicionamento de informações claro e que facilite a visualização.
