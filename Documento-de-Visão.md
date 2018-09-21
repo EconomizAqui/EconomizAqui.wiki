@@ -7,12 +7,13 @@ Data | Versão | Descrição | Responsáveis
 20/09/2018 | 0.5 | Criação de Restrições, tópico 6 | Matheus Roberto
 20/09/2018 | 0.6 | Criação de Visão geral do produto, tópico 4 | Matheus Roberto
 20/09/2018 | 0.7 | Criação da Introdução, tópico 1 | Matheus Roberto
+20/09/2018 | 0.8 | Criação da Descrições da Parte Interessada e do Usuário, tópico 3 | Vinícius Cantuária
 
 ## Índice Analítico
   - 1 [Introdução](#1-introdução)
     - 1.1 [Propósito](#11-propósito)
     - 1.2 [Escopo](#12-escopo)
-    - 1.3 Definições, acrônimos e abreviações
+    - 1.3 [Definições, acrônimos e abreviações](#13-definições,-acrônimos-e-abreviações)
     - 1.4 [Referências](#14-referências)
     - 1.5 [Visão geral](#15-visão-geral)
   - 2 [Posicionando](#2-posicionando)
@@ -20,17 +21,17 @@ Data | Versão | Descrição | Responsáveis
     - 2.2 [Instrução do Problema](#22-instrução-do-problema)
     - 2.3 [Instrução de Posição do Produto](#23-instrução-de-posição-do-produto)
   - 3 [Descrições da Parte Interessada e do Usuário](#3-descrições-da-parte-interessada-e-do-usuário)
-    - 3.1 Demográficos de Mercado
-    - 3.2 Resumo da Parte Interessada
-    - 3.3 Resumo do Usuário
-    - 3.4 Ambiente do Usuário
-    - 3.5 Perfis das Partes Interessadas
-    - 3.6 Perfis do Usuário
+    - 3.1 [Demográficos de Mercado](#31-demográficos-de-mercado)
+    - 3.2 [Resumo da Parte Interessada](#32-resumo-da-parte-interessada)
+    - 3.3 [Resumo do Usuário](#33-resumo-do-usuário)
+    - 3.4 [Ambiente do Usuário](#34-ambiente-do-usuário)
+    - 3.5 [Perfis das Partes Interessadas](#35-perfis-das-partes-interessadas)
+    - 3.6 [Perfis do Usuário](#36-perfis-do-usuário)
     - 3.7 [Principais Necessidades da Parte Interessada ou do Usuário](#37-principais-necessidades-da-parte-interessada-ou-do-usuário)
       - 3.7.1 [Divulgação](#371-divulgação)
       - 3.7.2 [Deslocamento](#372-deslocamento)
       - 3.7.3 [Recordação](#373-recordação)
-    - 3.8 Alternativas e Concorrência
+    - 3.8 [Alternativas e Concorrência](#38-alternativas-e-concorrência)
   - 4 [Visão Geral do Produto](#4-visão-geral-do-produto)
     - 4.1 [Perspectiva do Produto](#41-perspectiva-do-produto)
     - 4.2 [Resumo das Capacidades](#42-resumo-dos-recursos)
@@ -50,6 +51,10 @@ O objetivo deste documento é apresentar a aplicação [Nome] e determinar a sua
 
 ### 1.2 Escopo
 Tendo em vista a dificuldade de se comparar os preços dos produtos em diferentes comércios, que não disponibilizam informações por meio da internet, surge a necessidade de uma aplicação para centralizar as informações sobre os produtos desejados, apresentando ao consumidor os estabelecimentos que tem os menores preços.
+
+### 1.3 Definições, acrônimos e abreviações
+  - FGA - Faculdade do Gama
+  - UnB - Universidade de Brasília
 
 ### 1.4 Referências
   - IBM. Documento de Visão. Disponível em: <https://www.ibm.com/support/knowledgecenter/pt-br/SSWMEQ_4.0.6/com.ibm.rational.rrm.help.doc/topics/r_vision_doc.html>. Acesso em: 16 de setembro de 2018.
@@ -85,6 +90,51 @@ Periodicamente, são feitas compras de produtos de limpeza e comidas para lares 
 
 ## 3 Descrições da Parte Interessada e do Usuário
 
+### 3.1 Demográficos de Mercado
+O mercado do comércio eletrónico é precário em relação a aplicação com comparações de preços de produto domésticos. Com isso, visamos preencher esse vazio com nossa aplicação para os consumidores possam economizar no seu orçamento.
+
+### 3.2 Resumo da Parte Interessada
+Nome | Descrição | Responsabilidade
+-- | -- | --
+Equipe de Desenvolvimento e Gerenciamento | Estudantes da disciplina de Arquitetura e Desenho de Software ministrada na FGA, UnB. | Gerenciar, desenvolver, testar e implantar o software descrito nesse documento.
+
+### 3.3 Resumo do Usuário
+Nome | Descrição
+-- | --
+Consumidor | Indivíduo que faz compras de produtos domésticos periodicamente.
+
+### 3.4 Ambiente do Usuário
+A aplicação poderá ser utilizada em todos dispositivo com navegador e acesso a internet.
+
+### 3.5 Perfis das Partes Interessadas
+| | |
+| -- | -- |
+| Representantes | Amanda Bezerra |
+| | Caio Gabriel |
+| | Eduardo Junio |
+| | João Saliba |
+| | Mateus de Oliveira |
+| | Matheus Roberto |
+| | Rafael Bragança |
+| | Vinícius Bandeira |
+| | Vinícius Cantuária |
+| Descrição | Desenvolvedores e gerentes de software. |
+| Tipo | Estudantes da disciplina de Arquitetura e Desenho de Software ministrada na FGA, UnB. |
+| Responsabilidades | Gerenciar, desenvolver, testar e implantar o software descrito nesse documento. |
+| Critérios de sucesso | Entregar os artefatos e funcionalidades solicitados dentro do prazo. |
+| Envolvimento | Alto |
+| Problemas/Comentários | Relacionar a disponibilidade dos membros da equipe aos prazos estabelecidos |
+
+### 3.6 Perfis do Usuário
+| | |
+| -- | -- |
+| Representantes | Consumidor |
+| Tipo | Indivíduo que faz compras de produtos domésticos periodicamente. |
+| Responsabilidades | Manter o cadastro atualizado. |
+| Critérios de sucesso | Economizar dinheiro. |
+| Envolvimento | Alto |
+| Problemas/Comentários | - |
+
 ### 3.7 Principais Necessidades da Parte Interessada ou do Usuário
 
 #### 3.7.1 Divulgação
@@ -97,6 +147,7 @@ Para a comparação de preços é necessário ir de comércio em comércio procu
 Para fazer a comparação de preços as pessoas costumam confiar em suas lembranças e os mais cuidados anotar em papéis, porém quando se trata de vários produtos é difícil lembrar o preço de cada um, tanto para fazer uma comparação entre comércios quanto para comparar com o mês anterior.
 
 ### 3.8 Alternativas e Concorrência
+Não há alternativas e concorrência para esse tipo de aplicação.
 
 ## 4 Visão Geral do Produto
 
