@@ -47,7 +47,7 @@ Data | Versão | Descrição | Responsáveis
 ## 1 Introdução
 
 ### 1.1 Propósito
-O objetivo deste documento é apresentar a aplicação EconomizAe e determinar a sua utilidade e funcionalidade. Com esse propósito, será realizada uma exposição detalhada do projeto, de modo a abranger as inovações ofertadas pela aplicação, através de tópicos relativos à descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto e outros. Dessa forma, espera-se que o leitor seja capaz de entender a proposta e as suas aplicabilidades.
+O objetivo deste documento é apresentar a aplicação EconomizAqui e determinar a sua utilidade e funcionalidade. Com esse propósito, será realizada uma exposição detalhada do projeto, de modo a abranger as inovações ofertadas pela aplicação, através de tópicos relativos à descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto e outros. Dessa forma, espera-se que o leitor seja capaz de entender a proposta e as suas aplicabilidades.
 
 ### 1.2 Escopo
 Tendo em vista a dificuldade de se comparar os preços dos produtos em diferentes comércios, que não disponibilizam informações por meio da internet, surge a necessidade de uma aplicação para centralizar as informações sobre os produtos desejados, apresentando ao consumidor os estabelecimentos que tem os menores preços.

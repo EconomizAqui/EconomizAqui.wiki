@@ -1,4 +1,4 @@
-# EconomizAe
+# EconomizAqui
 <p align="justify">Projeto desenvolvido por alunos da Universidade de Brasília para aplicabilidade dos conhecimentos adquiridos na disciplina de Arquitetura e Desenho de Software.</p>
 
 ## Integrantes
