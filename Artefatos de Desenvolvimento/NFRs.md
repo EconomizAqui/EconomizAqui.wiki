@@ -4,4 +4,4 @@ Data | Versão | Descrição | Responsáveis
 
 ### ℹ️ Segurança
 
-<p align="center"><a href="https://github.com/DSW-2018/projetoDesenho/blob/master/imagens/modelagem/nfr-seguranca.png" target="_blank"><img width="600"src="https://github.com/DSW-2018/projetoDesenho/blob/master/imagens/modelagem/nfr-seguranca.png"></a></p>
+<p align="center"><a href="https://github.com/DSW-2018/projetoDesenho/blob/master/imagens/modelagem/nfr-seguranca.png" target="_blank"><img width="1000"src="https://github.com/DSW-2018/projetoDesenho/blob/master/imagens/modelagem/nfr-seguranca.png"></a></p>
