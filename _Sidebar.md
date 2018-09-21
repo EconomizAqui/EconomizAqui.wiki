@@ -11,7 +11,9 @@
 
 - Artefatos de Desenvolvimento
   - [Documento de Visão](Documento-de-Visão)
-  - [Elicitação de Requisitos](Elicitacao-de-Requisitos)
+  - [Elicitação de Requisitos](Elicitacao-de-Requisitos) 
+  - [NFRs](https://github.com/DSW-2018/projetoDesenho/wiki/NFRs)
+
 
 - Dinâmicas
   - Dinâmica 1
