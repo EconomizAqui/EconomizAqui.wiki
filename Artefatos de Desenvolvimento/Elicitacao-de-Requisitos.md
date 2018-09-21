@@ -49,32 +49,32 @@ Data | Versão | Descrição | Responsáveis
 #### 3.2.1 Requisitos de Usabilidade
 
 |Feature|Importância 4|Importância 3|Importância 2|Total acima de 2|MoSCoW|
-|---|----|----|----|----|
-|RU01 - Tempo mínimo para a execução de uma atividade|||||||
-|RU02 - Recuperação à falhas|||||||
-|RU03 - Baixo número de erros na execução de uma tarefa|||||||
-|RU04 - Número pequeno de passos para realização de um processo|||||||
+|---|----|----|----|----|----|
+|RU01 - Tempo mínimo para a execução de uma atividade||||||
+|RU02 - Recuperação à falhas||||||
+|RU03 - Baixo número de erros na execução de uma tarefa||||||
+|RU04 - Número pequeno de passos para realização de um processo||||||
 |RU05 - Facilidade de Uso|||||||
-||||||||
+|||||||
 
 ### 3.2.2 Requisitos de Confiabilidade
 
 |Feature|Importância 4|Importância 3|Importância 2|Total acima de 2|MoSCoW|
-|---|----|----|----|----|
-|RC01 - Segurança|||||||
-|RC02 - Disponibilidade|||||||
-|RC03 - Tempo Médio entre Falhas (MTBF)|||||||
-|RC04 - Tempo Médio para Reparo (MTTR)|||||||
-|RC05 - Taxa de erros ou defeitos|||||||
+|---|----|----|----|----|----|
+|RC01 - Segurança||||||
+|RC02 - Disponibilidade||||||
+|RC03 - Tempo Médio entre Falhas (MTBF)||||||
+|RC04 - Tempo Médio para Reparo (MTTR)||||||
+|RC05 - Taxa de erros ou defeitos||||||
 
 ### 3.2.3 Requisitos de Desempenho
 
 |Feature|Importância 4|Importância 3|Importância 2|Total acima de 2|MoSCoW|
-|---|----|----|----|----|
-|RD01 - Otimização de acessos|||||||
-|RD02 - Tempo de processamento|||||||
-|RD03 - Tempo de resposta|||||||
-||||||||
+|---|----|----|----|----|----|
+|RD01 - Otimização de acessos||||||
+|RD02 - Tempo de processamento||||||
+|RD03 - Tempo de resposta||||||
+|||||||
 
 
 
