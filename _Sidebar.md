@@ -11,6 +11,7 @@
 
 - Artefatos de Desenvolvimento
   - [Documento de Visão](Documento-de-Visão)
+  - [Elicitação de Requisitos](Elecitacao-de-Requisitos)
 
 - Dinâmicas
   - Dinâmica 1
