@@ -7,7 +7,7 @@
 |--|--|--|
 | Amanda Bezerra | 15/0057113 | [amandabezerra](https://github.com/amandabezerra) |
 | Caio Gabriel | 15/0007329 | [caiogabrielaraujo](https://github.com/caiogabrielaraujo) |
-| Eduardo Junio | 14/0168192 | [Eduardojvr](https://github.com/Eduardojvr) |
+| Eduardo Júnio | 14/0168192 | [Eduardojvr](https://github.com/Eduardojvr) |
 | João Saliba | 15/0012934 | [joaosaliba](https://github.com/joaosaliba) |
 | Mateus de Oliveira | 14/0154817 | [MateusO97](https://github.com/MateusO97) |
 | Matheus Roberto | 13/0126721 | [Matheus456](https://github.com/Matheus456) |
