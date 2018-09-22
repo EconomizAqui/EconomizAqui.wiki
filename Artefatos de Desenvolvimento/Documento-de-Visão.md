@@ -8,6 +8,7 @@ Data | Versão | Descrição | Responsáveis
 20/09/2018 | 0.6 | Criação de Visão geral do produto, tópico 4 | Matheus Roberto
 20/09/2018 | 0.7 | Criação da Introdução, tópico 1 | Matheus Roberto
 20/09/2018 | 0.8 | Criação da Descrições da Parte Interessada e do Usuário, tópico 3 | Vinícius Cantuária
+22/09/2018 | 0.9 | Alinhamento do texto e complemento em tópicos. | Eduardo Júnio
 
 ## Índice Analítico
   - 1 [Introdução](#1-introdução)
@@ -47,10 +48,10 @@ Data | Versão | Descrição | Responsáveis
 ## 1 Introdução
 
 ### 1.1 Propósito
-O objetivo deste documento é apresentar a aplicação EconomizAqui e determinar a sua utilidade e funcionalidade. Com esse propósito, será realizada uma exposição detalhada do projeto, de modo a abranger as inovações ofertadas pela aplicação, através de tópicos relativos à descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto e outros. Dessa forma, espera-se que o leitor seja capaz de entender a proposta e as suas aplicabilidades.
+<p align="justify"> O objetivo deste documento é apresentar a aplicação EconomizAqui e determinar a sua utilidade e funcionalidade. Com esse propósito, será realizada uma exposição detalhada do projeto, de modo a abranger as inovações ofertadas pela aplicação, através de tópicos relativos à descrição do problema, oportunidade de negócios, descrição dos envolvidos, restrições do projeto e outros. Dessa forma, espera-se que o leitor seja capaz de entender a proposta e as suas aplicabilidades.</p>
 
 ### 1.2 Escopo
-Tendo em vista a dificuldade de se comparar os preços dos produtos em diferentes comércios, que não disponibilizam informações por meio da internet, surge a necessidade de uma aplicação para centralizar as informações sobre os produtos desejados, apresentando ao consumidor os estabelecimentos que tem os menores preços.
+<p align="justify"> Tendo em vista as dificuldades em se comparar os preços dos produtos em diferentes comércios, que não disponibilizam informações por meio da internet, surge a necessidade de uma aplicação para centralizar as informações sobre os produtos desejados, apresentando ao consumidor os estabelecimentos que tem os menores preços.</p>
 
 ### 1.3 Definições, acrônimos e abreviações
   - FGA - Faculdade do Gama
@@ -62,12 +63,12 @@ Tendo em vista a dificuldade de se comparar os preços dos produtos em diferente
   - Matrícula Web. Documentação Suplementar. Disponível em:  <https://github.com/requisitos-de-software-2018-1-grupo-1/matricula-web/wiki/Documentação-Suplementar>. Acesso em 20 de setembro de 2018.
 
 ### 1.5 Visão Geral
-A organização do documento dá-se de maneira a possibilitar ao leitor uma melhor visualização das informações expostas. Com essa finalidade, apresenta-se inicialmente a motivação por trás da implementação, que culminou no desenvolvimento dessa proposta. Em segunda instância, são expostos os envolvidos no projeto, explicitando a equipe responsável pela gestão e desenvolvimento do software e evidenciando o valor que este irá agregar aos usuários. Logo, o arquivo retrata todas as funcionalidades do sistema e demais requisitos fundamentais para a documentação do mesmo.
+<p align="justify"> A organização do documento dá-se de maneira a possibilitar ao leitor uma melhor visualização das informações expostas. Com essa finalidade, apresenta-se inicialmente a motivação por trás da implementação, que culminou no desenvolvimento dessa proposta. Em segunda instância, são expostos os envolvidos no projeto, explicitando a equipe responsável pela gestão e desenvolvimento do software e evidenciando o valor que este irá agregar aos usuários. Logo, o arquivo retrata todas as funcionalidades do sistema e demais requisitos fundamentais para a documentação do mesmo.</p>
 
 ## 2 Posicionando
 
 ### 2.1 Oportunidade de Negócios
-Periodicamente, são feitas compras de produtos de limpeza e comidas para lares e comércios. Com isso, o consumidor acaba deixando de economizar por não saber quais são os lugares com os preços mais baratos. Vendo essa necessidade de economizar, a aplicação mostrará os preços dos ítens mais baratos dos mercados mais próximos.
+<p align="justify"> Periodicamente, são feitas compras de produtos de limpeza e alimentos para lares e comércios. Com isso, o consumidor acaba deixando de economizar por não saber quais são os lugares com os preços mais baixos. Vendo essa necessidade de economizar, a aplicação mostrará os preços dos itens com valores mais baixos dos mercados mais próximos.</p>
 
 ### 2.2 Instrução do Problema
 | | |
@@ -91,7 +92,7 @@ Periodicamente, são feitas compras de produtos de limpeza e comidas para lares 
 ## 3 Descrições da Parte Interessada e do Usuário
 
 ### 3.1 Demográficos de Mercado
-O mercado do comércio eletrónico é precário em relação a aplicação com comparações de preços de produto domésticos. Com isso, visamos preencher esse vazio com nossa aplicação para os consumidores possam economizar no seu orçamento.
+<p align="justify"> O mercado de comércio eletrônico é precário em relação à aplicação que faz comparações de preços de produtos domésticos. Com isso, visamos preencher esse lacuna com nossa aplicação para que os consumidores possam economizar no seu orçamento.</p>
 
 ### 3.2 Resumo da Parte Interessada
 Nome | Descrição | Responsabilidade
@@ -138,13 +139,13 @@ A aplicação poderá ser utilizada em todos dispositivo com navegador e acesso 
 ### 3.7 Principais Necessidades da Parte Interessada ou do Usuário
 
 #### 3.7.1 Divulgação
-A forma de divulgação mais comum utilizada por comércios é o panfleto, porém algumas vezes eles se encontram desatualizados e para alterar isto deve se criar um novo, sem contar que alguns lugares não divulgam os preços.
+<p align="justify"> A forma de divulgação mais comum utilizada por comércios é o panfleto, porém algumas vezes eles se encontram desatualizados e para alterar isto deve se criar um novo, sem contar que alguns lugares não divulgam os preços.</p>
 
 #### 3.7.2 Deslocamento
-Para a comparação de preços é necessário ir de comércio em comércio procurando o melhor preço para comprar o produto desejado, isso demanda tempo e custo de locomoção.
+<p align="justify"> Para a comparação de preços é necessário ir de comércio em comércio procurando o melhor preço para comprar o produto desejado, isso demanda tempo e custo de locomoção.</p>
 
 #### 3.7.3 Recordação
-Para fazer a comparação de preços as pessoas costumam confiar em suas lembranças e os mais cuidados anotar em papéis, porém quando se trata de vários produtos é difícil lembrar o preço de cada um, tanto para fazer uma comparação entre comércios quanto para comparar com o mês anterior.
+<p align="justify"> Para fazer a comparação de preços as pessoas costumam confiar em suas lembranças e os mais cuidados anotar em papéis, porém quando se trata de vários produtos é difícil lembrar o preço de cada um, tanto para fazer uma comparação entre comércios quanto para comparar com o mês anterior.</p>
 
 ### 3.8 Alternativas e Concorrência
 Não há alternativas e concorrência para esse tipo de aplicação.
@@ -153,7 +154,7 @@ Não há alternativas e concorrência para esse tipo de aplicação.
 
 ### 4.1 Perspectiva do produto
 
-O sistema terá a função de auxiliar os consumidores, identificando os melhores preços entre os comércios. O mesmo fornecerá comparações sobre produtos iguais de diferentes comércios, indicando ao consumidor qual é o comércio mais econômico para ele realizar as compras.
+<p align="justify"> O sistema terá a função de auxiliar os consumidores, identificando os melhores preços entre os comércios. O mesmo fornecerá comparações sobre produtos iguais de diferentes comércios, indicando ao consumidor qual é o comércio mais econômico para ele realizar as compras.</p>
 
 ### 4.2 Resumo dos recursos
 
@@ -201,7 +202,7 @@ Para a utilização do produto descrito, o usuário deverá ter acesso aos dados
 
 - RC02 - Disponibilidade
 
-  O sistema deve permanecer disponível por todo o tempo, 24/7. Para isso, o servidor deve ficar em um ambiente preparado para tal, afim de evitar possíveis contra tempos. A manutenção deve ser feita em um período fora do horário de pico, pela madrugada.
+<p align="justify"> O sistema deve permanecer disponível por todo o tempo, 24/7. Para isso, o servidor deve ficar em um ambiente preparado para tal, afim de evitar possíveis contra tempos. A manutenção deve ser feita em um período fora do horário de pico, pela madrugada.</p>
 
 - RC03 - Tempo Médio entre Falhas (MTBF)
 
