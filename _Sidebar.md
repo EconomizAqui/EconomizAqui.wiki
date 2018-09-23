@@ -14,7 +14,7 @@
   - [Elicitação de Requisitos](Elicitacao-de-Requisitos) 
   - [NFRs](https://github.com/DSW-2018/projetoDesenho/wiki/NFRs)
 
--Artefatos Organizacionais
+- Artefatos Organizacionais
   - [Plano de Gerenciamento de Risco](Plano-de-Gerenciamento-de-Riscos)
 
 - Dinâmicas
