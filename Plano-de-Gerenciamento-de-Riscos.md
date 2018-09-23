@@ -9,7 +9,7 @@ Segundo o PMBOK, Planejar o gerenciamento dos riscos é o processo de definiçã
 
 ### 2.1 Responsabilidades
 
-Como está sendo feito o planejamento para gerenciar os riscos do projeto é de grande importância um papel que tenha conhecimento e responsabilidade para coordenar a gestão dos riscos. Nesse projeto em questão, o responsável por esse monitoramento é o Scrum Master da equipe, onde este tem o dever de detectá-los e fornecer meios cabíveis de solucioná-los.
+Como está sendo feito o planejamento para gerenciar os riscos do projeto é de grande importância um papel que tenha conhecimento e responsabilidade para coordenar a gestão dos riscos. Nesse projeto em questão, inicialmente o responsável por esse monitoramento é o Scrum Master da equipe, onde este tem o dever de detectá-los e fornecer meios cabíveis de solucioná-los. No entanto, todo o pessoal da equipe, no decorrer do projeto deve e será encorajado a identificar riscos.
 
 ## 3 Estrutura Analitica de Riscos - EAR
 
@@ -79,12 +79,16 @@ O grau de probabilidade, impacto e prioridade irá ser feito de acordo com as ta
 |Impacto|Intervalo|
 |-------|---------|
 |***Muito Baixo***| Menor que 10%|
-|***Baixo***|entre 11% a 30%|
-|***Médio***|entre 31% a 50%|
-|***Alto***|entre 51% a 60%|
-|***Muito Alto***|acima de 60%|
+|***Baixo***|entre 11% a 25%|
+|***Médio***|entre 26% a 40%|
+|***Alto***|entre 41% a 55%|
+|***Muito Alto***|acima de 55%|
 
 * ***Prioridade***
+
+A prioridade é medida a partir análise entre a Probalidade e o Impacto. O resultado final são pontuações que foram geradas a partir da seguinte linha simples de raciocínio:
+Riscos com probabilidade muito alta e Impacto muito alto têm prioridade máxima.
+Riscos com probabilidade muito baixa e Impacto muito baixo, têm prioridade mínima.
 
 |Probabilidade/Impacto|Muito Baixo|Baixo|Médio|Alta|Muito Alta|
 |---------------|---------|----------|---------|-----------|-----------|
