@@ -255,7 +255,7 @@ Continuar equilibrando equipe através dos pareamentos
 Monitoramento feito através da criação de histórias de usuário sem dificuldades
 
 * ***Resposta***
-Continuar equilibrando equipe através dos pareamentos
+Compartilhar com terceiros para que possa ser tirado o melhor proveito
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
@@ -267,4 +267,53 @@ Realização de testes de usabilidade
 * ***Resposta***
 Aceitar boa usabilidade
 
+ |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
+|----|----|---|----|---|-------|
+|RP04| Métricas de qualidade superarem o nível aceitável |Médio|Alto|Médio|Explorar|
+
+* ***Monitoramento***
+Efetuar testes de qualidade
+
+* ***Resposta***
+Explorar mais afim de melhorar ainda mais se possível
+
+ |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
+|----|----|---|----|---|-------|
+|RP05|Cliente aceitar projeto |Alta|Alto|Alto|Aceitar|
+
+* ***Monitoramento***
+Manter contato com cliente
+
+* ***Resposta***
+Aceitar e entregar 
+
+ |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
+|----|----|---|----|---|-------|
+|RP06| Aceitação do produto pelo mercado|Baixo|Médio|Baixo|Compartilhar|
+
+* ***Monitoramento***
+Conferir número de acessos
+
+* ***Resposta***
+Compartilhar as técnicas empregadas 
+
+ |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
+|----|----|---|----|---|-------|
+|RP07| Alta produtividade dos membros|Médio|Médio|Médio|Explorar|
+
+* ***Monitoramento***
+Monitorar tempo gasto para entregas das hsitórias
+
+* ***Resposta***
+Explorar afim de produzir mais
+
+ |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
+|----|----|---|----|---|-------|
+|RP08| Finalização do projeto dentro do programado|Alto|Alto|Alto|Aceitar|
+
+* ***Monitoramento***
+Conferir se o projeto está de acordo com cronograma
+
+* ***Resposta***
+Aceitar o fim de projeto
 
