@@ -28,6 +28,9 @@ O objetivo deste documento é conter os riscos referentes ao  projeto, seguindo 
 |RN19| Entregas incompletas | Gerenciamento | Controle|
 
 ### 2.2 Riscos Positivos
+
+|ID|Descrição|Categoria EAR|Subcategoria EAR|
+|-----|------|-------|---------|
 |RP01| Membro se adaptarem rapidamente às tecnologias| Técnico| Tecnologia|
 |RP02| Elicitação dos requisitos ter ocorrido adequadamente| Técnico| Requisitos|
 |RP03| Produto desenvolvido com alta usabilidade | Técnico| Interface|
