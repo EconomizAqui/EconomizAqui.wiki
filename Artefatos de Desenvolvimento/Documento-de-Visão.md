@@ -9,6 +9,7 @@ Data | Versão | Descrição | Responsáveis
 20/09/2018 | 0.7 | Criação da Introdução, tópico 1 | Matheus Roberto
 20/09/2018 | 0.8 | Criação da Descrições da Parte Interessada e do Usuário, tópico 3 | Vinícius Cantuária
 22/09/2018 | 0.9 | Alinhamento do texto e complemento em tópicos. | Eduardo Júnio
+24/09/2018 | 0.10 | Criação de Recursos do Produto, tópico 5 | Matheus Roberto
 
 ## Índice Analítico
   - 1 [Introdução](#1-introdução)
@@ -36,7 +37,7 @@ Data | Versão | Descrição | Responsáveis
   - 4 [Visão Geral do Produto](#4-visão-geral-do-produto)
     - 4.1 [Perspectiva do Produto](#41-perspectiva-do-produto)
     - 4.2 [Resumo das Capacidades](#42-resumo-dos-recursos)
-  - 5 Recursos do Produto
+  - 5 [Recursos do Produto](#5-recursos-do-produto)
   - 6 [Restrições](#6-restrições)
   - 7 [Faixas de Qualidade](#7-faixas-de-qualidade)
     - 7.1 [Usabilidade](#71-usabilidade)
@@ -164,6 +165,19 @@ Não há alternativas e concorrência para esse tipo de aplicação.
 | Análise da lista de compra mais econômica | Lista de compra que compara o preço de cada produto em vários comércios e mostra em qual local saí mais barato o conjunto de compras |
 | Visualização do histórico do preço de um produto | Gráfico indicando o comportamento do preço do produto no decorrer de um intervalo |
 | Avaliação do usuário sobre o preço do produto | Espaço reservado para que o usuário possa avaliar a veracidade dos preços |
+
+## 5 Recursos do Produto
+
+* Pesquisar produto ou comércio desejado
+* Visualizar histórico de pesquisas
+* Visualizar menor preço dentre os comércios de uma determinada região
+* Criar lista de compras
+* Sugerir comércio com o menor custo para a lista de compras
+* Cadastrar produto ou comércio
+* Atualizar preço de um produto
+* Seguir um produto ou comércio
+* Notificar alterações de preços em um produto seguido
+* Visualizar histórico de preços de um produto ou comércio
 
 ## 6 Restrições
 
