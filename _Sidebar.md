@@ -20,6 +20,7 @@
 
 - Artefatos Organizacionais
   - [Plano de Gerenciamento de Risco](Plano-de-Gerenciamento-de-Riscos)
+     - [Detalhamento dos Riscos](Detalhamento--dos-Riscos)
 
 - Dinâmicas
   - Dinâmica 1
