@@ -50,188 +50,188 @@ Neste tópico será feito a avaliação dos riscos de acordo com seu impacto, pr
 |----|----|---|----|---|-------|
 |RN01|Dificuldade na aprendizagem das tecnologias (linguagens)|Média|Muito Alto|Alto|Mitigar|
 
-* Monitoramento
+* ***Monitoramento***
 Monitorar o grau de aprendizagem de cada membro da equipe
 
-* Resposta
+* ***Resposta***
 Aplicar dojos, com a finalidade de elevar o conhecimento do grupo.
 
 |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN02| Equipe não possuir domínio do código|Média|Alto|Médio|Prevenir|
 
-* Monitoramento 
+* ***Monitoramento***
 Monitorar frequentemente dúvidas abertas na issues
 
-* Resposta
+* ***Resposta***
 Aplicar dojos, com a finalidade de elevar o conhecimento do grupo.
 
 |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN03|Equipe não conseguir desenvolver a arquitetura |Baixa|Médio|Baixo|Prevenir|
 
-* Monitoramento
+* ***Monitoramento***
 Integrante responsável pela arquitetura verificar constantemente a integridade da arquitetura
 
-* Reposta
+* ***Reposta***
 Elaboração de correções arquiteturais
 
 |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN04|Dificuldade na Elicitação de Requisitos|Baixa|Médio|Baixo|Aceitar|
 
-* Monitoramento
+* ***Monitoramento***
 Monitorar os métodos utilizados para elicitação
 
-* Reposta
+* ***Reposta***
 Utilizar outros métodos de elicitação que ainda não foram empregados
 
 |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN05|Escopo muito grande em relação ao prazo de entregada da matéria|Baixo|Alto|Alto|Mitigar|
-*Monitoramento
+* ***Monitoramento***
 Verificar constantemente a viabilidade do desenvolvimento do escopo
-*Resposta
+* ***Resposta***
 Reduzir escopo ao primordial
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN06| Interface pouco amigável|Alta|Muito Alta|Muito alta|Prevenir|
 
-* Monitoramento
+* ***Monitoramento***
 Fazer com frequência testes de usabilidade
 
-* Resposta
+* ***Resposta***
 Aumentar usabilidade
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN07|Métricas relacionadas à qualidade não atingirem pontuação aceitável |Alta|média|Alta|Prevenir|
 
-* Monitoramento
+* ***Monitoramento***
 Monitorar frequentemente os níveis de qualidade de código
 
-* Resposta
+* ***Resposta***
 Melhorar qualidade do código
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN08|Cliente mudar escopo|Média|Alta|Médio|Mitigar|
 
-* Monitoramento
+* ***Monitoramento***
 Manter contato com cliente afim de assegurar validade do escopo
 
-* Resposta
+* ***Resposta***
 Acatar mudanças requeridas.
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN09|Cliente atrasar para definição do escopo|Alta|Muito Alto|Muito Alto|Mitigar|
 
-* Monitoramento
+* ***Monitoramento***
 Estar atento aos prazos definidos pela matéria
 
-* Respostas
+* ***Respostas***
 Guiar cliente da melhor maneira
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN10|Alto preço para custeio do projeto|Alta|Alta|Alta|Aceitar|
 
-* Monitoramento
+* ***Monitoramento***
 Conferir frequentemente gastos
 
-* Resposta
+* ***Resposta***
 Alteração do escopo para o mínimo aceitável
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN11|Algum membro desistir da matéria|Média|Muito Alta|Muito Alta|Previnir|
 
-* Monitoramento
+* ***Monitoramento***
 Verificar motivação em relação a disciplina
 
-* Resposta
+* ***Resposta***
 Rotação de pareamento para reduzir impacto 
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN12| Algum membro ficar ausente|Muito Alto|Médio|Médio|Aceitar|
 
-* Monitoramento
+* ***Monitoramento***
 Todos membros foram avisados caso algum imprevisto aconteça e comece a existir a necessidade de se ausentar que seja informado aos demais membros.
 
-* Resposta
+* ***Resposta***
 Divisão do Trabalho do membro pelos outros integrantes
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN13|Houver perda de equipamentos|Baixa|Médio|Baixo|Aceitar|
 
-* Monitoramento
+* ***Monitoramento***
 O integrante que perdeu o equipamento buscar uma forma de comunicar o grupo sobre a perda
 
-* Resposta
+* ***Resposta***
 Utilizar equipamentos disponíveis na faculdade
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN14| Falta de compromisso por algum membro|Muito Baixa|Médio|Muito Baixo|Transferir|
 
-* Monitoramento
+* ***Monitoramento***
 Verificar empenho dos membros
 
-* Resposta
+* ***Resposta***
 Reunião sob o assunto e redistribuição das atividades entre membros motivados
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN15|Dificuldade de comunicação na equipe|Média|Alto|Médio|Prevenir|
 
-* Monitoramento
+* ***Monitoramento***
 Garantir que todos membros possuam formas de acesso aos meios de comunicação definidos
 
-* Resposta
+* ***Resposta***
 Alterar para um meio de comunicação no qual todos possuam acesso
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN16|Erro no planejamento do projeto|Baixa|Alta|baixa|Prevenir|
 
-* Monitoramento
+* ***Monitoramento***
 Membros em geral conferir o planejamento
 
-* Resposta
+* ***Resposta***
 Replanejar
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN17|Dificuldade para fechamento de Sprint|Alto|Alto|Alto|Mitigar|
 
-* Monitoramento
+* ***Monitoramento***
 Fazer entregas o mais cedo possível
 
-* Resposta
+* ***Resposta***
 Alterar prazo de entrega em um ou dois dias  para efetuar o fechamento
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN18|Erros no cronograma|Alto|Alto|Alto|Prevenir|
 
-* Monitoramento
+* ***Monitoramento***
 Conferir constantemente se o projeto está de acordo com cronogramam
 
-* Respostas
+* ***Respostas***
 Refazer cronograma
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
 |RN19|Entregas incompletas|Médio|Alto|Médio|Transferir|
 
-* Monitoramento
+* ***Monitoramento***
 Monitorar as entregas
 
-* Resposta
+* ***Resposta***
 Remanejar entregas incompletas para outro membro
 
 
