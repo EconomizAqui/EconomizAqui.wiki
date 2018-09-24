@@ -249,23 +249,22 @@ Continuar equilibrando equipe através dos pareamentos
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
-|RP01| Membro se adaptarem rapidamente às tecnologias |Médio|Alto|Médio|Melhorar|
+|RP02|  Elicitação dos requisitos ter ocorrido adequadamente |Médio|Médio|Médio|Compartilhar|
 
 * ***Monitoramento***
-Monitoramento realizado pela quantidade de pontos entregues
+Monitoramento feito através da criação de histórias de usuário sem dificuldades
 
 * ***Resposta***
 Continuar equilibrando equipe através dos pareamentos
 
  |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
 |----|----|---|----|---|-------|
-|RP01| Membro se adaptarem rapidamente às tecnologias |Médio|Alto|Médio|Melhorar|
+|RP03| Produto desenvolvido com alta usabilidade|Médio|Médio|Médio|Aceitar|
 
 * ***Monitoramento***
-Monitoramento realizado pela quantidade de pontos entregues
+Realização de testes de usabilidade
 
 * ***Resposta***
-Continuar equilibrando equipe através dos pareamentos
-
+Aceitar boa usabilidade
 
 
