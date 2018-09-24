@@ -235,6 +235,37 @@ Monitorar as entregas
 Remanejar entregas incompletas para outro membro
 
 
+### 3.2 Riscos positivos
+
+ |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
+|----|----|---|----|---|-------|
+|RP01| Membro se adaptarem rapidamente às tecnologias |Médio|Alto|Médio|Melhorar|
+
+* ***Monitoramento***
+Monitoramento realizado pela quantidade de pontos entregues
+
+* ***Resposta***
+Continuar equilibrando equipe através dos pareamentos
+
+ |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
+|----|----|---|----|---|-------|
+|RP01| Membro se adaptarem rapidamente às tecnologias |Médio|Alto|Médio|Melhorar|
+
+* ***Monitoramento***
+Monitoramento realizado pela quantidade de pontos entregues
+
+* ***Resposta***
+Continuar equilibrando equipe através dos pareamentos
+
+ |ID|Descrição|Probabilidade| Impacto|Prioridade|Estrategia|
+|----|----|---|----|---|-------|
+|RP01| Membro se adaptarem rapidamente às tecnologias |Médio|Alto|Médio|Melhorar|
+
+* ***Monitoramento***
+Monitoramento realizado pela quantidade de pontos entregues
+
+* ***Resposta***
+Continuar equilibrando equipe através dos pareamentos
 
 
 
