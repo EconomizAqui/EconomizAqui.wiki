@@ -14,6 +14,10 @@
   - [Elicitação de Requisitos](Elicitacao-de-Requisitos) 
   - [NFRs](https://github.com/DSW-2018/projetoDesenho/wiki/NFRs)
 
+- Artefatos de Modelagem do Sistema
+  - [Diagrama de Caso de Uso](Diagrama-de-Caso-de-Uso)
+  - [Diagrama de Domínio](Diagrama-de-Domínio)
+
 - Artefatos Organizacionais
   - [Plano de Gerenciamento de Risco](Plano-de-Gerenciamento-de-Riscos)
 
