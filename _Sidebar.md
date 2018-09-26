@@ -9,6 +9,8 @@
   - [Ata 04](Ata-04)
   - [Ata 05](Ata-05)
 
+- [Metodologia](metodologia)
+
 - Artefatos de Desenvolvimento
   - [Documento de Visão](Documento-de-Visão)
   - [Elicitação de Requisitos](Elicitacao-de-Requisitos) 
