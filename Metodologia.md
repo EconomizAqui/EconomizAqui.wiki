@@ -1,0 +1,1 @@
+# Metodologia utilizada pelo grupo
