@@ -14,6 +14,8 @@ Data | Versão | Descrição | Responsáveis
 
 O diagrama abaixo foi produzido com o auxílio do software [Astah](http://astah.net/editions/community).
 
+![](https://lh6.googleusercontent.com/giT8se_BXAqOgRiVwooeqsuaEtam6Ekw21hhzguK-Vols__jyFi31CPI1Uv_c7DR93Dy4wq3wb9DCz29VkPsNwX8sEGkOvpfPIeC5qC_nBMvllmDOO-IU_h6ccxYqWepUaWMhlkT)
+
 # Referências
 
  - Linguagem de Modelagem Unificada em Português- Disponível no Material
