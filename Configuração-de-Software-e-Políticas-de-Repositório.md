@@ -2,16 +2,16 @@ Data | Versão | Descrição | Responsáveis
 -- | -- | -- | --
 29/10/2018 | 1.0 | Versão inicial do documento | Amanda Bezerra
 
-- [Introdução](#introducao)
-- [Itens de Configuração](#itens-de-configuracao)
+- [Introdução](#introdução)
+- [Itens de Configuração](#itens-de-configuração)
 - [Ferramentas](#ferramentas)
-- [Políticas de Repositório](#pol-ticas-de-repositorio)
-  * [Política de Commits](#politica-de-commits)
-  * [Política de Branches](#politica-de-branches)
-  * [Política de Issues](#politica-de-issues)
-  * [Política de aprovação](#politica-de-aprova--o)
-- [Gerenciamento de documentação](#gerenciamento-de-documentacao)
-  * [Políticas de commits e branches de documentos](#politicas-de-commits-e-branches-de-documentos)
+- [Políticas de Repositório](#políticas-de-repositório)
+  * [Política de Commits](#política-de-commits)
+  * [Política de Branches](#política-de-branches)
+  * [Política de Issues](#política-de-issues)
+  * [Política de aprovação](#política-de-aprovação)
+- [Gerenciamento de documentação](#gerenciamento-de-documentação)
+  * [Políticas de commits e branches de documentos](#políticas-de-commits-e-branches-de-documentos)
   * [Versionamento de documentos](#versionamento-de-documentos)
 - [Monitoramento e controle](#monitoramento-e-controle)
 
@@ -23,7 +23,7 @@ Serão detalhadas as ferramentas, políticas de repositório, gerenciamento de d
 # Itens de Configuração
 Os artefatos utilizados no projeto que serão tratados como itens de configuração e, portanto, necessitam de gerenciamento são:
 - **Documentos:** arquivos de texto utilizados para documentar e registrar planejamentos, reuniões, descrição de produtos, artefatos de desenvolvimento, processos, entre outros.
-- **Código:** conjunto de arquivos de texto que reúne código de uma ou mais linguaguens de programação ou marcação.
+- **Código:** conjunto de arquivos de texto que reúne código de uma ou mais linguagens de programação ou marcação.
 
 # Ferramentas
 A tabela a seguir descreve as ferramentas que serão utilizadas no desenvolvimento e manutenção do projeto, bem como suas respectivas utilizações.
@@ -69,30 +69,30 @@ O repositório do projeto terá os seguintes tipos de branch:
 
 - **master:** branch única que mantém uma versão estável do projeto
 - **develop:** branch única que mantém uma versão atualizada do projeto
-- **USX_nome_da_usa** ou **TSX_nome_da_ts**: branch utilizada para desenvolver uma única feature, história de usuário ou história técnica
+- **USX_nome_da_usa** ou **TSX_nome_da_ts**: branch utilizada para desenvolver uma única _feature_, história de usuário ou história técnica
 - **fix_nome_da_correcao:** branch utilizada para correção de um defeito
 
 ![](https://wac-cdn.atlassian.com/dam/jcr:b5259cce-6245-49f2-b89b-9871f9ee3fa4/03%20.svg?cdnVersion=k)
 
 ## Política de Issues
-<p align="justify"> As _issues_ devem ser abertas no repositório para relatar _bugs_ a serem corrigidos, descrever histórias de usuário ou histórias técnicas a serem implementadas ou solicitar suporte.
+<p align="justify"> As issues devem ser abertas no repositório para relatar <i>bugs</i> a serem corrigidos, descrever histórias de usuário ou histórias técnicas a serem implementadas ou solicitar suporte.
 
-As _issues_ relacionadas a correções e histórias devem ser pontuadas e assinadas, afim de determinar o esforço necessário para que sejam implementadas, bem como identificar os desenvolvedores responsáveis pela implementação.
+As issues relacionadas a correções e histórias devem ser pontuadas e assinadas, afim de determinar o esforço necessário para que sejam implementadas, bem como identificar os desenvolvedores responsáveis pela implementação.
 
-É recomendado a utilização de _labels_ para melhorar a identificação e organização das _issues_. </p>
+É recomendado a utilização de _labels_ para melhorar a identificação e organização das issues. </p>
 
 Para criação de uma _issue_, deve ser utilizado este [template](https://github.com/DSW-2018/projetoDesenho/blob/master/.github/ISSUE_TEMPLATE.md).
 
 ## Política de aprovação
-<p align="justify"> As alterações realizadas por implementação de _features_ e correções de _bugs_ são incorporadas ao projeto através de _pull requests_. Para que um _pull request_ seja aceito, este deve estar em conformidade com os padrões de commit e estilo de código estabelecidos. Outro critério de aceitação de um _pull request_ é que a _build_ da ferramenta de integração contínua deve ser aprovada, constando como "passed", salvo casos específicos que devem ser devidamente justificados. </p>
+<p align="justify"> As alterações realizadas por implementação de <i>features</i> e correções de <i>bugs</i> são incorporadas ao projeto através de pull requests. Para que um pull request seja aceito, este deve estar em conformidade com os padrões de commit e estilo de código estabelecidos. Outro critério de aceitação de um pull request é que a <i>build</i> da ferramenta de integração contínua deve ser aprovada, constando como "passed", salvo casos específicos que devem ser devidamente justificados. </p>
 
-Para criação de um _pull request_, deve ser utilizado este [template](https://github.com/DSW-2018/projetoDesenho/blob/master/.github/PULL_REQUEST_TEMPLATE.md).
+Para criação de um pull request, deve ser utilizado este [template](https://github.com/DSW-2018/projetoDesenho/blob/master/.github/PULL_REQUEST_TEMPLATE.md).
 
 # Gerenciamento de documentação
 Toda documentação do projeto deve estar disponível na [wiki](https://github.com/DSW-2018/projetoDesenho/wiki) do projeto.
 
 ## Políticas de commits e branches de documentos
-<p align="justify"> As mesmas políticas para commits de código são aplicadas para commits de documentos, mas no que diz respeito a branches, não há padrões estabelecidos para sua criação e manutenção, exigindo apenas que toda documentação estável esteja na branch _master_. </p>
+<p align="justify"> As mesmas políticas para commits de código são aplicadas para commits de documentos, mas no que diz respeito a branches, não há padrões estabelecidos para sua criação e manutenção, exigindo apenas que toda documentação estável esteja na branch <i>master</i>. </p>
 
 ## Versionamento de documentos
 É recomendado que todos os documentos possuam uma tabela de histórico de versão no topo do documento como esta:
